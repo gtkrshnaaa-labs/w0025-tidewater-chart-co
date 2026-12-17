@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <base href="../" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reading Charts | Tidewater</title>
+    <meta name="description" content="Design stock nautical chart shop with coastal chart catalogue, reading guide, chandlery visits, logbook journal, and a chart tray." />
+    <meta name="author" content="gtkrshnaaa" />
+    <meta name="creator" content="gtkrshnaaa" />
+    <meta name="publisher" content="gtkrshnaaa" />
+    <link rel="author" href="https://github.com/gtkrshnaaa" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="src/styles/site.css" />
+  </head>
+  <body data-page="reading" data-nav="reading">
+    <a href="#main-content" class="skip-link">Skip to content</a>
+    <header id="site-header" class="site-header"></header>
+
+    <main id="main-content" class="page-main" tabindex="-1">
+      <section class="page-hero">
+        <p class="eyebrow">How to use a sheet</p>
+        <h1>A short guide to datum, depth, and direction.</h1>
+        <p class="lede">The few conventions worth knowing before you read or frame a Tidewater chart.</p>
+      </section>
+      <section class="section info-section" aria-label="Reading Charts">
+        <div class="info-block">
+          <h2>Three marks to find first</h2>
+          <p>Before reading depths, locate the title block, the scale, and the compass rose.</p>
+          <div class="info-cards"><article class="info-card"><h3>Scale</h3><p>The ratio tells you how many metres on land one millimetre represents.</p></article><article class="info-card"><h3>Datum</h3><p>Soundings are measured at lowest astronomical tide.</p></article><article class="info-card"><h3>Rose</h3><p>Outer ring is true north; inner ring points to magnetic north.</p></article></div>
+        </div>
+        <div class="info-block">
+          <h2>Soundings and contours</h2>
+          <p>Numbers on water are metres of depth. Lines join equal depths and show the shape of the seabed or shoreline.</p>
+          <ul class="info-list"><li>Subscript numbers show drying height</li><li>Contours thicken every five metres</li><li>Current arrows show set and drift</li></ul>
+        </div>
+        <div class="info-block">
+          <h2>Plotting with a pencil</h2>
+          <p>Use a 2B pencil and a soft eraser so marks lift cleanly. A straight edge and dividers are enough for a bearing; no app required.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer" class="site-footer"></footer>
+    <div id="item-modal" class="modal-backdrop" aria-hidden="true"></div>
+    <div id="tray-drawer" class="drawer-backdrop" aria-hidden="true"></div>
+    <div id="live-toast" class="live-toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <script src="src/data/site.data.js" defer></script>
+    <script src="src/data/items.data.js" defer></script>
+    <script src="src/data/blog.data.js" defer></script>
+    <script src="src/state/store.js" defer></script>
+    <script src="src/lib/focus-trap.js" defer></script>
+    <script src="src/components/cards.js" defer></script>
+    <script src="src/components/header.js" defer></script>
+    <script src="src/components/footer.js" defer></script>
+    <script src="src/components/modal.js" defer></script>
+    <script src="src/components/drawer.js" defer></script>
+    <script src="src/pages/home.js" defer></script>
+    <script src="src/pages/catalog.js" defer></script>
+    <script src="src/pages/detail.js" defer></script>
+    <script src="src/pages/journal.js" defer></script>
+    <script src="src/pages/info.js" defer></script>
+    <script src="src/main.js" defer></script>
+  </body>
+</html>

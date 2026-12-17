@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <base href="../" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chandlery | Tidewater</title>
+    <meta name="description" content="Design stock nautical chart shop with coastal chart catalogue, reading guide, chandlery visits, logbook journal, and a chart tray." />
+    <meta name="author" content="gtkrshnaaa" />
+    <meta name="creator" content="gtkrshnaaa" />
+    <meta name="publisher" content="gtkrshnaaa" />
+    <link rel="author" href="https://github.com/gtkrshnaaa" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="src/styles/site.css" />
+  </head>
+  <body data-page="visit" data-nav="visit">
+    <a href="#main-content" class="skip-link">Skip to content</a>
+    <header id="site-header" class="site-header"></header>
+
+    <main id="main-content" class="page-main" tabindex="-1">
+      <section class="page-hero">
+        <p class="eyebrow">Visit the harbour counter</p>
+        <h1>A counter, a roll of kraft tubes, and the flat-proof drawer.</h1>
+        <p class="lede">The chandlery opens Wednesday to Sunday by the harbour, with every chart available to view flat before you buy.</p>
+      </section>
+      <section class="section info-section" aria-label="Chandlery">
+        <div class="info-block">
+          <h2>Counter hours</h2>
+          <p>We keep a flat table for looking at sheets and a long drawer of proofs, misprints, and rare editions.</p>
+          <ul class="info-list"><li>Wednesday to Sunday, 09:00 to 17:00</li><li>Closed Monday and Tuesday</li><li>Flat proofs available to view</li></ul>
+        </div>
+        <div class="info-block">
+          <h2>Finding the shed</h2>
+          <p>Pier 3, Shed Row, look for the blue shutter and the brass barometer by the door.</p>
+          <div class="info-cards"><article class="info-card"><h3>Address</h3><p>Unit 2, Pier 3, Shed Row Harbour.</p></article><article class="info-card"><h3>Ferry</h3><p>Harbour Line stops at Pier 3 gate.</p></article><article class="info-card"><h3>Access</h3><p>Level concrete apron from the quay.</p></article></div>
+        </div>
+        <div class="info-block">
+          <h2>Framing and tubes</h2>
+          <p>Charts ship rolled in a thick kraft tube with a slip of tissue. For framing, we suggest a simple black or pale oak frame with a wide mat and museum glass.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer id="site-footer" class="site-footer"></footer>
+    <div id="item-modal" class="modal-backdrop" aria-hidden="true"></div>
+    <div id="tray-drawer" class="drawer-backdrop" aria-hidden="true"></div>
+    <div id="live-toast" class="live-toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <script src="src/data/site.data.js" defer></script>
+    <script src="src/data/items.data.js" defer></script>
+    <script src="src/data/blog.data.js" defer></script>
+    <script src="src/state/store.js" defer></script>
+    <script src="src/lib/focus-trap.js" defer></script>
+    <script src="src/components/cards.js" defer></script>
+    <script src="src/components/header.js" defer></script>
+    <script src="src/components/footer.js" defer></script>
+    <script src="src/components/modal.js" defer></script>
+    <script src="src/components/drawer.js" defer></script>
+    <script src="src/pages/home.js" defer></script>
+    <script src="src/pages/catalog.js" defer></script>
+    <script src="src/pages/detail.js" defer></script>
+    <script src="src/pages/journal.js" defer></script>
+    <script src="src/pages/info.js" defer></script>
+    <script src="src/main.js" defer></script>
+  </body>
+</html>
