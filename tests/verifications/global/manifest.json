@@ -1,0 +1,26 @@
+{
+  "schema": "verification-global-manifest/v2",
+  "status": "verified",
+  "score": 100,
+  "updated_at": "2026-12-17T02:16:31.733952Z",
+  "project": "Tidewater Chart Co.",
+  "packages": [
+    {
+      "id": "task-002-tidewater-chart-co",
+      "path": "tasks/task-002-tidewater-chart-co",
+      "revision": 1,
+      "score": 100,
+      "evidence": "17/17",
+      "seal": "95f5aec62a4227a3183d3acf7b79e917cdeea58fbff98d72a450b9a7933ae954"
+    }
+  ],
+  "totals": {
+    "sealed_packages": 1,
+    "packages_at_100": 1,
+    "evidence_passed": 17,
+    "tests_passed": 10,
+    "tests_total": 10,
+    "accessibility_violations": 0
+  },
+  "seal": "4b702e9269d53eec104542db3e0220f5dc5015817f79a3c66a093d223a73dcbd"
+}

@@ -1,0 +1,15 @@
+{
+  "schema": "verification-index/v1",
+  "project": "Tidewater Chart Co.",
+  "updated_at": "2026-12-17T02:16:31.733952Z",
+  "packages": [
+    {
+      "id": "task-002-tidewater-chart-co",
+      "path": "tasks/task-002-tidewater-chart-co",
+      "status": "verified",
+      "revision": 1,
+      "score": 100,
+      "seal": "95f5aec62a4227a3183d3acf7b79e917cdeea58fbff98d72a450b9a7933ae954"
+    }
+  ]
+}
